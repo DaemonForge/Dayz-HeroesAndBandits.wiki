@@ -2,14 +2,14 @@
 There are helper function to help you provide custom loadouts or skins to players based on their Affinity, Level, Humanity, or Stats
 
 ## Get Player Skin
-```cpp
+```ruby
 m_HeroesAndBandits.getPlayerSkin(PlayerID)
 ```
 This will return the players skin based on what is defined in the BambiSkins, HeroSkins, or BanditSkins in the config file
 
 
 ## Get Player Affinity
-```cpp
+```javascript
 m_HeroesAndBandits.GetPlayerAffinity(PlayerID)
 ```
 This will return the players Affinity in a string usually bambi, hero, bandit but this can be configured by the server admins will return bambi(Default Level Affinity) if the player can't be found
