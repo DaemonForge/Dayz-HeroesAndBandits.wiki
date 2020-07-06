@@ -42,7 +42,7 @@ m_HeroesAndBandits.updatePlayerTotals()
 This will load and then recalculate all of the player's humanity based on the current action values. Since this will load all players into the local system, it is recommended to remove the code and restart the server once it finishes booting. To prevent any potential performance decreases especially on large population servers.
 ## Example init.c Vanilla
 [https://pastebin.com/w2747tsG](https://pastebin.com/w2747tsG)
-```javascript
+```c
 void main()
 {
 	//INIT WEATHER BEFORE ECONOMY INIT------------------------
@@ -203,7 +203,7 @@ Mission CreateCustomMission(string path)
 
 ## Example init.c for expansion mod
 [https://pastebin.com/RMtTuAuX](https://pastebin.com/RMtTuAuX)
-```javascript
+```c
 /**
  * init.c
  *
