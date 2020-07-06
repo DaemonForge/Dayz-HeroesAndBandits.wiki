@@ -17,7 +17,15 @@ Each command and the GUI can be disabled in the server configuration
 - [Actions Config File](https://pastebin.com/x80YZaKQ)
 - [Actions Config File w/ Expansion](https://pastebin.com/9v6Pwnta)
 
+## Supported Languages
+- English
+- French
+- Russian - Thanks @NeonMurder
+- German  - Thanks @ServerAtze
+- Polish  - Thanks @Kirlen
+- Portuguese - Thanks @Wwillers
 
+(If you want your language supported please contact me)
 ## To-Do List
 - Get guards to shoot guns at players when the zone kills them
 - Add custom skins for Hero's and Bandits so they are more easily identifiable
