@@ -41,7 +41,8 @@ m_HeroesAndBandits.updatePlayerTotals()
 ```
 This will load and then recalculate all of the player's humanity based on the current action values. Since this will load all players into the local system, it is recommended to remove the code and restart the server once it finishes booting. To prevent any potential performance decreases especially on large population servers.
 ## Example init.c Vanilla
-```c
+[https://pastebin.com/w2747tsG](https://pastebin.com/w2747tsG)
+```javascript
 void main()
 {
 	//INIT WEATHER BEFORE ECONOMY INIT------------------------
@@ -84,7 +85,7 @@ void main()
 	
 	//   * * * * * * * * * * * * HEROES AND BANDITS CHANGES START * * * * * * * * * * * * * *
 	
-	// Remove the "//" to have my mod recalcuate new humanity levels for players
+	// Remove the "//" to have my mod recalculate new humanity levels for players
 	
 	//m_HeroesAndBandits.updatePlayerTotals();
 	
@@ -157,7 +158,7 @@ class CustomMission: MissionServer
 		
 		//  * * * * * * * * * * * * HEROES AND BANDITS CHANGES START * * * * * * * * * * * * * *
 		
-		//	Give hero or bandit specific load outs 
+		//	Give hero or bandit specific load-outs 
 		
 		TStringArray bandanaMask = {"BandanaMask_BlackPattern","BandanaMask_CamoPattern","BandanaMask_GreenPattern", "BandanaMask_PolkaPattern"};
 		if(m_HeroesAndBandits.GetPlayerHeroOrBandit(player.GetIdentity().GetPlainId()) == "bandit")
@@ -178,7 +179,7 @@ class CustomMission: MissionServer
 			player.GetInventory().CreateInInventory("WaterproofBag_Green"); // spawn with a waterproof bag
 		}
 		
-		if ( m_HeroesAndBandits.GetPlayerStat( player.GetIdentity().GetPlainId(), "Medic" ) > 100) //Player has made over 50 Medic Actions so giving them a first aid kit
+		if ( m_HeroesAndBandits.GetPlayerStat( player.GetIdentity().GetPlainId(), "Medic" ) > 100) //Player has made over 100 Medic Actions so giving them a first aid kit
 		{
 			EntityAI firstAidKit = player.GetInventory().CreateInInventory("FirstAidKit");
 				firstAidKit.GetInventory().CreateInInventory("TetracyclineAntibiotics");
@@ -199,7 +200,9 @@ Mission CreateCustomMission(string path)
 ```
 
 
+
 ## Example init.c for expansion mod
+[https://pastebin.com/RMtTuAuX](https://pastebin.com/RMtTuAuX)
 ```c
 /**
  * init.c
@@ -269,7 +272,7 @@ void main()
 	}
 	//   * * * * * * * * * * * * HEROES AND BANDITS CHANGES START * * * * * * * * * * * * * *
 	
-	// Remove the "//" to have my mod recalcuate new humanity levels for players
+	// Remove the "//" to have my mod recalculate new humanity levels for players
 	
 	//m_HeroesAndBandits.updatePlayerTotals();
 	
@@ -383,7 +386,7 @@ class CustomMission: MissionServer
 			player.GetInventory().CreateInInventory("WaterproofBag_Green"); // spawn with a waterproof bag
 		}
 		
-		if ( m_HeroesAndBandits.GetPlayerStat( player.GetIdentity().GetPlainId(), "Medic" ) > 100) //Player has made over 50 Medic Actions so giving them a first aid kit
+		if ( m_HeroesAndBandits.GetPlayerStat( player.GetIdentity().GetPlainId(), "Medic" ) > 100) //Player has made over 100 Medic Actions so giving them a first aid kit
 		{
 			EntityAI firstAidKit = player.GetInventory().CreateInInventory("FirstAidKit");
 				firstAidKit.GetInventory().CreateInInventory("TetracyclineAntibiotics");
