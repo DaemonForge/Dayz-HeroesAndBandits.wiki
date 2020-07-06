@@ -168,7 +168,7 @@ class CustomMission: MissionServer
 			
 		}
 		
-		float playerHumanity m_HeroesAndBandits.GetPlayerHumanity(player.GetIdentity().GetPlainId());
+		float playerHumanity = m_HeroesAndBandits.GetPlayerHumanity(player.GetIdentity().GetPlainId());
 		if(playerHumanity < -4001) // Player is level 2 bandit or higher
 		{
 			player.GetInventory().CreateInInventory("CourierBag"); // spawn with a Courier Bag
