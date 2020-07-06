@@ -1,7 +1,7 @@
 These functions are to help developers (they will not work as they are shown below in the unit.c)
 
 ### New Player Action
-```Javascript
+```Ruby
 GetHeroesAndBandits().NewPlayerAction(PlayerID, ActionName) 
 ```
 Adds an action to the player, adding an action to the player will update the stat, update the player's humanity, action must exist in the config or it will consider the action to give 0 humanity
