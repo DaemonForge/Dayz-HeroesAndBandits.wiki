@@ -1,4 +1,3 @@
-# Developer Helper Functions
 These functions are to help developers (they will not work as they are shown below in the unit.c)
 
 ### New Player Action
