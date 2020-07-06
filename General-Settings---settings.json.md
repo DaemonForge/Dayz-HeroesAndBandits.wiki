@@ -15,7 +15,7 @@
     "ExceptionLogs": 1, // 1 Enabled|0 Disabled   If enabled this will place Exception Logs in the Script.log
     "VerboseLogs": 0, // 1 Enabled|0 Disabled   If enabled this will place Verbose Logs in the Script.log good for trouble shooting why a zone might not be working
     "DebugLogs": 0, // 1 Enabled|0 Disabled   If enabled this will place Debug Logs in the Script.log good for developers trying to mod my mod
-    "BambiSkins": [    //These are the list of skins for Bambis to be returned by the [Get Player Skin Command](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Helper-Functions-for-init.c#get-player-skin)
+    "BambiSkins": [    //These are the list of skins for Bambis to be returned by the Get Player Skin Command
         "SurvivorM_Boris",
         "SurvivorM_Hassan",
         "SurvivorF_Frida",
@@ -23,7 +23,7 @@
         "SurvivorM_Cyril",
         "SurvivorF_Gabi"
     ],
-    "HeroSkins": [     //These are the list of skins for Heroes to be returned by the [Get Player Skin Command](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Helper-Functions-for-init.c#get-player-skin)
+    "HeroSkins": [     //These are the list of skins for Heroes to be returned by the Get Player Skin Command
         "SurvivorM_Indar",
         "SurvivorM_Lewis",
         "SurvivorF_Linda",
@@ -36,7 +36,7 @@
         "SurvivorM_Niki",
         "SurvivorM_Rolf"
     ],
-    "BanditSkins": [     //These are the list of skins for Bandits to be returned by the [Get Player Skin Command](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Helper-Functions-for-init.c#get-player-skin)
+    "BanditSkins": [     //These are the list of skins for Bandits to be returned by the Get Player Skin Command
         "SurvivorM_Peter",
         "SurvivorM_Kaito",
         "SurvivorF_Naomi",
