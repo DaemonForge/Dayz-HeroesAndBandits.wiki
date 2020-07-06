@@ -203,7 +203,7 @@ Mission CreateCustomMission(string path)
 
 ## Example init.c for expansion mod
 [https://pastebin.com/RMtTuAuX](https://pastebin.com/RMtTuAuX)
-```c
+```javascript
 /**
  * init.c
  *
