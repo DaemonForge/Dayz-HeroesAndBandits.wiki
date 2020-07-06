@@ -201,7 +201,7 @@ Mission CreateCustomMission(string path)
 
 
 
-## Example init.c for expansion mod
+## Example init.c Expansion Mod
 [https://pastebin.com/RMtTuAuX](https://pastebin.com/RMtTuAuX)
 ```c
 /**
