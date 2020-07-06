@@ -11,10 +11,10 @@ This mod adds humanity to Dayz in a very expandable way, allow for server owners
 Each command and the GUI can be disabled in the server configuration
 
 ## Default Configs
-- [Settings Config File](https://pastebin.com/H4q9ARAd)
-- [Levels Config File](https://pastebin.com/JqRjFiY3)
-- [Zones Config File](https://pastebin.com/Nw0XpQ18)
-- [Actions Config File](https://pastebin.com/x80YZaKQ)
+- [Settings Config File](https://pastebin.com/H4q9ARAd) [Settings Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
+- [Levels Config File](https://pastebin.com/JqRjFiY3) [Levels Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
+- [Zones Config File](https://pastebin.com/Nw0XpQ18) [Zones Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
+- [Actions Config File](https://pastebin.com/x80YZaKQ) [Actions Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Actions-Config-%7C-actions.json)
 - [Actions Config File w/ Expansion](https://pastebin.com/9v6Pwnta)
 
 ## Supported Languages
