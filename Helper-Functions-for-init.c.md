@@ -1,4 +1,3 @@
-# Helper Functions for init.c
 There are helper function to help you provide custom loadouts or skins to players based on their Affinity, Level, Humanity, or Stats
 
 ## Get Player Skin
