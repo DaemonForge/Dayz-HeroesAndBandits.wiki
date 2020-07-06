@@ -1,4 +1,4 @@
-```c
+```java
 {
     "ConfigVersion": "4", //Config Version do not change
     "Mode": 0,  //Humanity/Affinity mode currently only mod 0 works
