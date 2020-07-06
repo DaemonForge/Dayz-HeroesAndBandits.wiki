@@ -1,4 +1,4 @@
-```JSON
+```Javascript
 {
     "ConfigVersion": "4",
     "Mode": 0,
