@@ -3,7 +3,7 @@
 This mod adds humanity to Dayz in a very expandable way, allow for server owners and mod creators to dictate almost everything including the ability to create customized Levels and Actions, the ability to create customized zones for exclusive use based on the player's stats
 
 ### Question and Support
-Either Message me on Discord DaemonForge#5454
+Message me on Discord DaemonForge#5454
 
 or
 
