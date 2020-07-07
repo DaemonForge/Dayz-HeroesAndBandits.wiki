@@ -118,3 +118,25 @@ class habPlayerAffinity
 	//Set the value of the points
 	void setPoints(float amount)
 }
+```
+
+### habLevel class outline
+```javascript
+class habLevel
+{
+	string Name
+	string Affinity
+	string LevelImage
+	float MinPoints
+	float MaxPoints
+}
+```
+
+### habAffinity class outline
+```javascript
+class habAffinity
+{
+	string Name
+	string DisplayName
+}
+```
