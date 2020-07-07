@@ -3,7 +3,7 @@ If you don't want zones you can just remove zones from the list/array, and sub-z
 
 Sub Zones are only checked if the player is in the parent zone this is to help with performance if a Sub Zone clips a parent zone the part of the zone out side the parent zone will not count as a zone
 
-Also it is important that zones do not overlap if they do it may cause issues with warnings and kill zones.
+Also it is important that zones at the same tier do not overlap if they do it may cause issues with warnings and kill zones.
 
 ```Javascript
 {
