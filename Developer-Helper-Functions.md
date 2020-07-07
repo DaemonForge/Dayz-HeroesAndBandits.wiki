@@ -103,7 +103,7 @@ class habStat
 ```
 
 ### habPlayerAffinity class outline
-```Javascript
+```php
 class habPlayerAffinity
 {
 	string Name
@@ -121,7 +121,7 @@ class habPlayerAffinity
 ```
 
 ### habLevel class outline
-```javascript
+```ruby
 class habLevel
 {
 	string Name
@@ -133,7 +133,7 @@ class habLevel
 ```
 
 ### habAffinity class outline
-```javascript
+```c
 class habAffinity
 {
 	string Name
