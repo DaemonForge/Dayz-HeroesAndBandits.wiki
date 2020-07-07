@@ -2,6 +2,10 @@
 
 This mod adds humanity to Dayz in a very expandable way, allow for server owners and mod creators to dictate almost everything including the ability to create customized Levels and Actions, the ability to create customized zones for exclusive use based on the player's stats
 
+### Question and Support
+Either Message me on Discord DaemonForge#5454
+or Join the [DayZ Modders Discord | https://discord.gg/DbrBGx](https://discord.gg/DbrBGx)
+
 ## Player Commands
 - "/humanity" in local chat will tell you you're humanity
 - "/stat ActionName" in local chat will give you how many times you have done a certain action
