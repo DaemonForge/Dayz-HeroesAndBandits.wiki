@@ -42,6 +42,11 @@ Returns INT of the player stat, if player or the player's stat doesn't exist it 
 GetHeroesAndBandits().GetPlayer(PlayerID)
 ```
 This return the object type HeroesAndBanditsPlayer
+On the client use the variable
+```
+HeroesAndBanditsPlayer g_HeroesAndBanditsPlayer
+```
+
 
 ### HeroesAndBanditsPlayer Class Outline
 ```Javascript
