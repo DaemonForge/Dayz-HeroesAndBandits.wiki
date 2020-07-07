@@ -44,7 +44,7 @@ GetHeroesAndBandits().GetPlayer(PlayerID)
 This return the object type HeroesAndBanditsPlayer
 
 ### HeroesAndBanditsPlayer Class Outline
-```java
+```javascript
 class HeroesAndBanditsPlayer
 {
 	string PlayerID
@@ -91,7 +91,7 @@ class HeroesAndBanditsPlayer
 ```
 
 ### habStat class outline
-```java
+```javascript
 class habStat
 {
 	string Name
@@ -103,7 +103,7 @@ class habStat
 ```
 
 ### habPlayerAffinity class outline
-```java
+```javascript
 class habPlayerAffinity
 {
 	string Name
@@ -121,7 +121,7 @@ class habPlayerAffinity
 ```
 
 ### habLevel class outline
-```java
+```javascript
 class habLevel
 {
 	string Name
@@ -133,7 +133,7 @@ class habLevel
 ```
 
 ### habAffinity class outline
-```java
+```javascript
 class habAffinity
 {
 	string Name
