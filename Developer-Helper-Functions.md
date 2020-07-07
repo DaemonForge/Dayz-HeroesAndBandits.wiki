@@ -44,7 +44,7 @@ GetHeroesAndBandits().GetPlayer(PlayerID)
 This return the object type HeroesAndBanditsPlayer
 
 ### HeroesAndBanditsPlayer Class Outline
-```
+```Javascript
 class HeroesAndBanditsPlayer
 {
 	string PlayerID
