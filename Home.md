@@ -5,7 +5,9 @@ This mod adds humanity to Dayz in a very expandable way, allow for server owners
 ### Question and Support
 Either Message me on Discord DaemonForge#5454
 
-or Join the [DayZ Modders Discord | https://discord.gg/DbrBGx](https://discord.gg/DbrBGx) and Ask in the #HeroesAndBandits Channel
+or
+
+Join the [DayZ Modders Discord | https://discord.gg/DbrBGx](https://discord.gg/DbrBGx) and Ask in the #HeroesAndBandits Channel
 
 ## Player Commands
 - "/humanity" in local chat will tell you you're humanity
