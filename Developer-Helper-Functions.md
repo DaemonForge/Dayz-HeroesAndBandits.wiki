@@ -47,9 +47,9 @@ This return the object type HeroesAndBanditsPlayer
 ```Javascript
 class HeroesAndBanditsPlayer
 {
-	string PlayerID;
-	ref array< ref habStat > Stats;
-	ref array< ref habPlayerAffinity > Affinities;
+	string PlayerID
+	ref array< ref habStat > Stats
+	ref array< ref habPlayerAffinity > Affinities
 	
 	// If called as new will attempt to load the player from the database if the player doesn't exist it will create the player.
 	void HeroesAndBanditsPlayer(string pID = "")
