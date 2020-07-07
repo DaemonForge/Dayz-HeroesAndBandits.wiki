@@ -1,3 +1,5 @@
+#### Default config
+[Default - settings.json](https://pastebin.com/H4q9ARAd)
 ```javascript
 {
     "ConfigVersion": "4", //Config Version do not change
