@@ -44,7 +44,7 @@ GetHeroesAndBandits().GetPlayer(PlayerID)
 This return the object type HeroesAndBanditsPlayer
 
 ### HeroesAndBanditsPlayer Class Outline
-```Javascript
+```ruby
 class HeroesAndBanditsPlayer
 {
 	string PlayerID
@@ -91,7 +91,7 @@ class HeroesAndBanditsPlayer
 ```
 
 ### habStat class outline
-```Javascript
+```ruby
 class habStat
 {
 	string Name
@@ -103,7 +103,7 @@ class habStat
 ```
 
 ### habPlayerAffinity class outline
-```php
+```ruby
 class habPlayerAffinity
 {
 	string Name
@@ -133,7 +133,7 @@ class habLevel
 ```
 
 ### habAffinity class outline
-```c
+```ruby
 class habAffinity
 {
 	string Name
