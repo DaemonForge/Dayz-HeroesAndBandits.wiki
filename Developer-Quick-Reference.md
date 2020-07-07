@@ -86,7 +86,7 @@ class HeroesAndBanditsPlayer
 	//Returns the stat total for a given stat name
 	float getStat(string statName){
 	
-	// Updates the player stat and increases the affinity total, then notifys the player, and will return true if player leveled up from the action
+	// Updates the player stat and increases the affinity total, and will return true if player leveled up from the action
 	bool NewAction(string actionName){
 	
 	//Will recalculate all the of the players affinities based the current action amounts
