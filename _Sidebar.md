@@ -1,4 +1,4 @@
-### Heroes And Bandits
+### Menu
 * [Home](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki)
 * [Settings - General](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
 * [Settings - Levels](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
