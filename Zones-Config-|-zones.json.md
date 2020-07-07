@@ -1,5 +1,5 @@
 Zones can be used in many ways, including PVE server to keep PvP player away from PvE Players
-If you don't want zones you can just remove zones from the list/array, and sub-zones use the same object as parents you can have as many sub-zones and sub-sub-zones as you want theoretically you can have almost unlimited sub zones but there is a JSON file limit of 64KB and nothing past 3 theirs of sub zones has been tested.
+If you don't want zones you can just remove zones from the list/array, and sub-zones use the same object as parents you can have as many sub-zones and sub-sub-zones as you want theoretically you can have almost unlimited sub zones but there is a JSON file limit of 64KB and nothing past 3 tiers of sub zones has been tested.
 
 Sub Zones are only checked if the player is in the parent zone this is to help with performance if a Sub Zone clips a parent zone the part of the zone out side the parent zone will not count as a zone
 
