@@ -16,7 +16,7 @@ This will return the players Affinity in a string Ussaly bambi, hero, bandit but
 ```Javascript
 GetHeroesAndBandits().GetPlayerHeroOrBandit(PlayerID) 
 ```
-Similar to the above except this can only return the hero or bandit affinities (This will be more useful once other affinities are enabled and you just want to know whether hero to bandit)
+Similar to the above except this can only return the hero, bambi or bandit affinities (This will be more useful once other affinities are enabled and you just want to know whether hero to bandit)
 
 ### Get Player Humanity
 
