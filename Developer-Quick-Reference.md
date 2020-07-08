@@ -1,4 +1,4 @@
-These functions are to help developers (they will not work as they are shown below in the unit.c)
+These functions are to help developers (they will not work as they are shown below in the init.c)
 
 ### New Player Action
 ```Javascript
