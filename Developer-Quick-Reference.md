@@ -12,6 +12,12 @@ GetHeroesAndBandits().GetPlayerAffinity(PlayerID)
 ```
 This will return the players Affinity in a string Ussaly bambi, hero, bandit but this can be configured by the server admins will return bambi(Default Level Affinity) if the player can't be found
 
+### Get Hero Or Bandit
+```Javascript
+GetHeroesAndBandits().GetPlayerHeroOrBandit(PlayerID) 
+```
+Similar to the above except this can only return the hero or bandit affinities and when used in other mods will return the higher of the two.
+
 ### Get Player Humanity
 
 ```Javascript
