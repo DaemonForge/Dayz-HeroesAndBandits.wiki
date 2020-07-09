@@ -1,5 +1,9 @@
 These functions are to help developers (they will not work as they are shown below in the init.c)
 
+### Precompiler Definition
+```
+HEROESANDBANDITSMOD
+```
 ### New Player Action
 ```Javascript
 GetHeroesAndBandits().NewPlayerAction(PlayerID, ActionName) 
