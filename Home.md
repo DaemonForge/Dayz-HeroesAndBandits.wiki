@@ -7,7 +7,7 @@ Message me on Discord DaemonForge#5454
 
 or
 
-Join the [DayZ Modders Discord | https://discord.gg/DbrBGx](https://discord.gg/DbrBGx) and Ask in the #HeroesAndBandits Channel
+Join the [DayZ Modders Discord | https://discord.gg/ug3Fhh9](https://discord.gg/ug3Fhh9) and Ask in the #HeroesAndBandits Channel
 
 ## Player Commands
 - "/humanity" in local chat will tell you you're humanity
