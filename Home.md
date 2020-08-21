@@ -18,7 +18,10 @@ Join the [DayZ Modders Discord | https://discord.gg/ug3Fhh9](https://discord.gg/
 Each command and the GUI can be disabled in the server configuration
 
 ## Default Configs
+There are two config modes for Heroes and Bandits, the first and default is The Simple configs (simple.json) this is the easiest way to get started with my mod even for those who want more complex features this can help get the baseline set up and working.
+### Simple Config
 - [Simple Config File](https://pastebin.com/uvQfLFae) | [Simple Config Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Simple-Config)
+### Advanced Configs
 - [Settings Config File](https://pastebin.com/H4q9ARAd) | [Settings Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
 - [Levels Config File](https://pastebin.com/JqRjFiY3) | [Levels Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
 - [Zones Config File](https://pastebin.com/Nw0XpQ18) | [Zones Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
