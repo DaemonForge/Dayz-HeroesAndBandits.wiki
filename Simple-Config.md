@@ -5,7 +5,7 @@ This is what I am calling the simple config it is meant to help new server owner
 ### ConfigVersion
 Current Default: `"ConfigVersion": "5"`
 This setting should not be changed this is what I use to help ensure the mod auto-updates the config values every time I update
-### "UseSimple": 1,
+### UseSimple
 Current Default: `"UseSimple": 1,`
 This is how you tell the mod to either use the simple config or use the advanced configs 
 - `1` It will use the simple config file to load
@@ -16,7 +16,7 @@ Current Default" `"KillFeed": 1,`
 This is a kill feed that notifies all players using the default notification system and provides you with a killfeed with the killer's affinity stated, also allows keeps track of if the killer was a guard
 - `1` Enableds the Killfeed
 - `0` Disables the Killfeed
-### "SucideFeed": 0,
+### SucideFeed
 Current Default" `"SucideFeed": 1,`
 This is a suicide feed notifying all players using the default notification system when a player kills them selfs
 - `1` Enableds the SucideFeed
@@ -27,7 +27,7 @@ This setting allows or prevents Bandits from removing their masks, this allows e
 - Make sure to have a list of masks in the **BanditMasks**
 - `1` Allows Bandits to remove their masks
 - `0` Prevent Bandits from removing their masks
-### "BanditCanRemoveArmBand": 1,
+### BanditCanRemoveArmBand
 Current Default" `"BanditCanRemoveArmBand": 1,`
 This setting allows or prevents Bandits from removing their Armbands, this allows ensuring that an Armband from **BanditArmBands** setting is auto attached to the player when their affinity changes or when they fresh spawn. 
 - Make sure to have a list of masks in the **BanditArmBands**
@@ -48,13 +48,13 @@ This setting is a list of all the valid masks for bandits, these masks will also
 ### BanditArmBands
 Current Default Value: `"BanditMasks": []`
 This setting is a list of all the valid armbands for bandits, these masks will also auto blocked from any other affinity from equipping them.
-### "HeroCanRemoveMask": 1,
+### HeroCanRemoveMask
 Current Default" `"HeroCanRemoveMask": 1,`
 This setting allows or prevents Heroes from removing their masks, this allows ensuring that a mask from **HeroMasks** setting is auto attached to the player when their affinity changes or when they fresh spawn. 
 - Make sure to have a list of masks in the **HeroMasks**
 - `1` Allows Heroes to remove their masks
 - `0` Prevent Heroes from removing their masks
-### "HeroCanRemoveArmBand": 1,
+### HeroCanRemoveArmBand
 Current Default" `"HeroCanRemoveArmBand": 1,`
 This setting allows or prevents Heroes from removing their Armbands, this allows ensuring that an Armband from **HeroArmBands** setting is auto attached to the player when their affinity changes or when they fresh spawn. 
 - Make sure to have a list of masks in the **HeroArmBands**
@@ -63,14 +63,14 @@ This setting allows or prevents Heroes from removing their Armbands, this allows
 ### HeroMasks
 Current Default Value: `"HeroMasks": []`
 This setting is a list of all the valid masks for heroes these armbands will also auto blocked from any other affinity from equipping them.
-### "HeroArmBands": [],
+### HeroArmBands
 This setting is a list of all the valid armbands for heroes these armbands will also auto blocked from any other affinity from equipping them.
-### "HeroOnlyItems": [],
+### HeroOnlyItems
 This is a list of items that only Heroes will be able to equip or put in their hands
-### "BanditOnlyItems": [],
+### BanditOnlyItems
 This is a list of items that only Bandits will be able to equip or put in their hands
-### "Expansion_EnableIconOnPlayerTag": 1,
-These are items that only Bandits will be able to equip or put in their hands
+### Expansion_EnableIconOnPlayerTag
+This requires expansion, 
 ### Levels
 Current Default Value
 ```json
