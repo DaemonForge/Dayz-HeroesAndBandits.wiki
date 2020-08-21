@@ -18,6 +18,7 @@ Join the [DayZ Modders Discord | https://discord.gg/ug3Fhh9](https://discord.gg/
 Each command and the GUI can be disabled in the server configuration
 
 ## Default Configs
+- [Simple Config File](https://pastebin.com/uvQfLFae) | [Simple Config Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Simple-Config)
 - [Settings Config File](https://pastebin.com/H4q9ARAd) | [Settings Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
 - [Levels Config File](https://pastebin.com/JqRjFiY3) | [Levels Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
 - [Zones Config File](https://pastebin.com/Nw0XpQ18) | [Zones Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
