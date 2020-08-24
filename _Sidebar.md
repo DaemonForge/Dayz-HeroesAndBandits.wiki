@@ -1,7 +1,7 @@
 ### Menu
 * [Home](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki)
-* [Simple - Config](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Simple-Config)
-* [Advanced Config-  General](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
+* [Simple Config](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Simple-Config)
+* [Advanced Config -  General](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
 * [Advanced Config - Levels](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
 * [Advanced Config - Actions](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Actions-Config-%7C-actions.json)
 * [Advanced Config - Zones](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
