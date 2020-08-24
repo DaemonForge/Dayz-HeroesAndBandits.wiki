@@ -14,9 +14,31 @@
     "AllowGUI": 1, // 1 Enabled|0 Disabled   If enabled it will alow players to open the GUI
     "GUIHeading": "#HAB_TITLE",   // This is the Heading for the Heroes and Bandits GUI, default is Heroes and Bandits in one of the supported languages 
     "HideKillsInGUI": 0, // 1 Enabled|0 Disabled   If enabled this hide Kills in the GUI
+    "BanditCanRemoveMask": 0, // 1 Enabled|0 Disabled  When enabled it will allow Bandits to remove there masks also auto attaches one if they spawn without one or their level changes
+    "BanditCanRemoveArmBand": 1, // 1 Enabled|0 Disabled  When enabled it will allow Bandits to remove there armbands also auto attaches one if they spawn without one or their level changes
+    "BanditMasks": [ //List of masks for bandits
+        "BandanaMask_RedPattern",
+        "BandanaMask_BlackPattern",
+        "BandanaMask_CamoPattern",
+        "BandanaMask_GreenPattern",
+        "BandanaMask_PolkaPattern",
+        "Bandana_Blue",
+        "Bandana_Pink",
+        "Bandana_Yellow"
+    ],
+    "BanditArmBands": [], //List of armbands for bandits
+    "HeroCanRemoveMask": 1, // 1 Enabled|0 Disabled  When enabled it will allow Heroes to remove there masks also auto attaches one if they spawn without one or their level changes
+    "HeroCanRemoveArmBand": 1, // 1 Enabled|0 Disabled  When enabled it will allow Heroes to remove their armbands also auto attaches one if they spawn without one or their level changes
+    "HeroMasks": [], //List of masks for heroes
+    "HeroArmBands": [], //List of armbands for heroes
+    "AffintyCantGoBelowZero": 1,// 1 Enabled|0 Disabled  This is used for mode 1 or 2 to prevent secondary affinities from going below 0 (This does not affect humanity
+    "Expansion_EnableIconOnPlayerTag": 1, // 1 Enabled|0 Disabled  This enables the humanity image to be shown on the players tag
+    "Expansion_ImageTypePlayerTag": 0, //0 Affinty Image / 1 Level Image
+    "Expansion_HideNameOnPlayerTag": 0, // 1 Enabled|0 Disabled  when enabled it hides the players name on the tag so only the image is shown
     "ExceptionLogs": 1, // 1 Enabled|0 Disabled   If enabled this will place Exception Logs in the Script.log
     "VerboseLogs": 0, // 1 Enabled|0 Disabled   If enabled this will place Verbose Logs in the Script.log good for trouble shooting why a zone might not be working
     "DebugLogs": 0, // 1 Enabled|0 Disabled   If enabled this will place Debug Logs in the Script.log good for developers trying to mod my mod
+    "DebugCommand": 0,
     "BambiSkins": [    //These are the list of skins for Bambis to be returned by the Get Player Skin Command
         "SurvivorM_Boris",
         "SurvivorM_Hassan",
