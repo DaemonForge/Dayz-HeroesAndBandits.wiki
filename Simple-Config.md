@@ -335,13 +335,13 @@ Default Value: `"GodModPlayers": 0,`
 With this provide Valid Players with God Mod
 ### PreventWeaponRaise
 Default Value: `"PreventWeaponRaise": 0,`
-With will prevent all Players from being able to raise their weapons
+With will prevent all players from being able to raise their weapons
 ### PreventActions
 Default Value: `"PreventActions": 0,`
-With will prevent all humanity affecting actions from counting on the players stats (this is useful for server events)
+With will prevent all humanity affecting actions from counting on the player's stats (this is useful for server events)
 ### PreventTrade
 Default Value: `"PreventTrade": 0,`
-If enabled and the (https://steamcommunity.com/sharedfiles/filedetails/?id=2202451506)[Trader Add On Mod] is installed, this will prevent players from using the trade interaction on traders
+If enabled and the [Trader Add On Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2202451506) is installed, this will prevent players from using the trade interaction on traders
 ### KillAggressors _DOES NOTHING YET_
 Default Value: `"KillAggressors": 0,`
 This setting does nothing yet will be added in the future
