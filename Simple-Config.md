@@ -303,8 +303,88 @@ Default Values
     ]
 ```
 
+### Name
+Default Value: `"Name": "Default Zone",`
+This is the name of the zone, it will be the header on welcome and warning messages also used in the kill feed when a guard kills a player.
+### X
+Default Value: `"X": 11250,`
+This is the X Coordinate for the Center of the Zone
+### Z
+Default Value: `"Z": 4300,`
+This is the Z Coordinate for the Center of the Zone
+### Radius
+Default Value: `"Radius": 60,`
+This is the Radius of the zone how far from the center you have to be, in order to be considered in the zone
+### MinHumanity
+Default Value: `"MinHumanity": -1000,`
+This is the Minimum Humanity the player must have in order to be allowed in the zone (be a **_Valid Player_**)
+### MaxHumanity
+Default Value: `"MaxHumanity": 1000,`
+This is the Maximum Humanity the player must have in order to be allowed in the zone (be a **_Valid Player_**)
+### WelcomeMessage
+Default Value: `"WelcomeMessage": "Welcome to the Default Zone",`
+This is the message provided to Valid players.
+### WarningMessage
+Default Value: `"WarningMessage": "!!Warning!! you are about to enter Default Zone if you continue you will be shot!",`
+This is the message provided to Non-Valid players.
+### OverrideSafeZone
+Default Value: `"OverrideSafeZone": 0,`
+With this enabled it will ensure that Non-Valid players can still be shot by guards and take damage
+### GodModPlayers
+Default Value: `"GodModPlayers": 0,`
+With this provide Valid Players with God Mod
+### PreventWeaponRaise
+Default Value: `"PreventWeaponRaise": 0,`
+With will prevent all Players from being able to raise their weapons
+### PreventActions
+Default Value: `"PreventActions": 0,`
+With will prevent all humanity affecting actions from counting on the players stats (this is useful for server events)
+### PreventTrade
+Default Value: `"PreventTrade": 0,`
+If enabled and the (https://steamcommunity.com/sharedfiles/filedetails/?id=2202451506)[Trader Add On Mod] is installed, this will prevent players from using the trade interaction on traders
+### KillAggressors _DOES NOTHING YET_
+Default Value: `"KillAggressors": 0,`
+This setting does nothing yet will be added in the future
+### RespawnTimer
+Default Value: `"RespawnTimer": 600,`
+This is the Respawn Timers for all guards, essentially how long it will take the guard will respawn after they have been killed, if the guard is killable
+### GuardDifficulty
+Default Value: `"GuardDifficulty": 5,`
+To simplify the simple config all guards in the zone will have the same settings if you wish to have different settings for each guard you must use the advanced configs
+- `5` Can't be killed, Can Shoot Throw Objects, and has 100% hit chance, 
+- `4` Can't be killed, has a 92% Base Hit Chance, with a medium-high fire rate 
+- `3` Can be killed, has a 90% Base Hit Chance high fire rate,
+- `2` Can be killed, has an 85% Base Hit Chance can be killed, medium fire rate  
+- `1` Can be killed, has an 80% Base Hit Chance can be killed, low fire rate 
+_[Use the Accuracy Table as reference for Approximate Accuracy ](https://github.com/daemonforge/Dayz-HeroesAndBandits/blob/master/Extras/AccuracyTable.csv)_
+### Guards
+Default Value: 
+```json
+"Guards": [ 
+      {
+            "X": 11250,
+            "Y": 290.2,
+            "Z": 4300,
+            "Orientation": 0,
+            "Skin": "SurvivorM_Hassan",
+            "WeaponInHands": "M4A1",
+            "WeaponInHandsAttachments": [
+               "M4_RISHndgrd",
+               "M4_OEBttstck",
+               "M68Optic"
+            ],
+            "GuardGear": [
+               "PlateCarrierVest",
+               "JungleBoots_Black",
+               "CargoPants_Black",
+               "M65Jacket_Black"
+             ]
+         }
+     ]
+```
 
-Full Default Config
+
+## Full Default Config
 ```javascript
 {
     "ConfigVersion": "5",
@@ -496,7 +576,7 @@ Full Default Config
                     "Z": 4300,
                     "Orientation": 0,
                     "Skin": "SurvivorM_Hassan",
-                    "WeaponInHands": "",
+                    "WeaponInHands": "M4A1",
                     "WeaponInHandsAttachments": [
                         "M4_RISHndgrd",
                         "M4_OEBttstck",
