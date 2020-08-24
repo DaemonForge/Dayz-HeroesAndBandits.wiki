@@ -1,6 +1,6 @@
 ```javascript
 {
-    "ConfigVersion": "4",   //Config Version do not change
+    "ConfigVersion": "5",   //Config Version do not change
     "NotificationMessageTime": 10,   // Ammount of time in seconds that the Actions notification will stay on the screen
     "NotificationColor": [ 200, 0, 200, 200 ],  // the color for the Action Notification
     "Actions": [   // A list of Actions that can be performed for the server 
