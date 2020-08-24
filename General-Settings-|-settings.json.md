@@ -2,8 +2,8 @@
 [Default - settings.json](https://pastebin.com/H4q9ARAd)
 ```javascript
 {
-    "ConfigVersion": "4", //Config Version do not change
-    "Mode": 0,  //Humanity/Affinity mode currently only mod 0 works
+    "ConfigVersion": "5", //Config Version do not change
+    "Mode": 0,  //Humanity/Affinity mode currently only mod 0 works, mode 2 enables the secondary affinities and 1 enables highest affinity
     "NotificationMessageTime": 15, //How long kill feed and suicide feed notification will stay on the page
     "KillFeed": 1, // 1 Enabled|0 Disabled  If enabled this will show a kill feed using system notifications
     "SucideFeed": 0, // 1 Enabled|0 Disabled  If enabled this will show a suicide feed using system notifications
