@@ -119,7 +119,12 @@ Current Default Value
             "Name": "Bandit Lv5",
             "Humanity": -50001
         }
-    ],
+    ]
+```
+These are the levels, you can change the names or the Humanity required to reach those levels, but in the simple config you must have an equal number of Hero and Bandit levels and no more of 5 for each, and must have 1 Bambi Level set at 0 if you want more customization on the levels then you must use the advanced configs.
+### Actions
+Default Value
+```json
     "Actions": [
         {
             "Name": "ZombieKill",
@@ -213,7 +218,48 @@ Current Default Value
             "Name": "MedicFeedVitamin",
             "Humanity": 10
         }
-    ],
+    ]
+```
+These are the list of actions and how much humanity it will give or remove
+
+The ones for Expansion are
+```json
+,
+        {
+            "Name": "ExpansionWall6x3Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionRamp6x1_5x6Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionRamp3x1_5x6Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionStairS1_5x3x3Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionFloor_6x6Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionFloor_3x3Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionFloor_3x6Raid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionSafeMiniRaid",
+            "Humanity": -100
+        {
+            "Name": "ExpansionSafeMediumRaid",
+            "Humanity": -150
+        {
+            "Name": "ExpansionSafeLargeRaid",
+            "Humanity": -200
+        }
+```
+### Simple Zones
+Default Values
+```json
     "Zones": [
         {
             "Name": "Default Zone",
@@ -255,9 +301,10 @@ Current Default Value
             ]
         }
     ]
-}
+```
 
 
+Full Default Config
 ```javascript
 {
     "ConfigVersion": "5",
