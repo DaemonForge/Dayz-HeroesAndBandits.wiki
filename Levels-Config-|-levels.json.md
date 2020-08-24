@@ -152,25 +152,77 @@
     },
     "Affinities": [  //This is the list of affinities 
         {
-            "Name": "hero",   // This is the affinity code to be matched for levels and actions
-            "DisplayName": "#HAB_HERO"   // This is the display name for the affinity default is localized text
+            "Name": "hero", //This is the affinity name used as a reference for internal operations, if using mode 0 or 2 you must not change hero/bandit/bambi
+            "DisplayName": "#HAB_HERO", //This is the display name for the affinity shown in the GUI
+            "Image": "HeroesAndBandits/gui/images/Hero.paa", //This is the icon shown for the affinity when using the Expansion tags with affinity image
+            "ItemBlackList": [ //This is the blacklists items that this affinity will not be able to put in their hands or attach to their character 
+                {
+                    "MinPoints": -1, //The min points the player must have for the black list to kick in (-1 is unlimited)
+                    "MaxPoints": -1, //The max points the player must have for the black list to kick in (-1 is unlimited)
+                    "Location": "all", //"all" is both in hands and on inventory, "inhands" just so they can't put in their hands, "attach" is just to prevent them from attaching the item to the body
+                    "Items": [  //A list of the items type
+                        "BandanaMask_RedPattern",
+                        "BandanaMask_BlackPattern",
+                        "BandanaMask_CamoPattern",
+                        "BandanaMask_GreenPattern",
+                        "BandanaMask_PolkaPattern",
+                        "Bandana_Blue",
+                        "Bandana_Pink",
+                        "Bandana_Yellow",
+                        "Bandana_RedPattern",
+                        "Bandana_BlackPattern",
+                        "Bandana_CamoPattern",
+                        "Bandana_GreenPattern",
+                        "Bandana_PolkaPattern"
+                    ]
+                }
+            ]
         },
         {
             "Name": "bandit",
-            "DisplayName": "#HAB_BANDIT"
+            "DisplayName": "#HAB_BANDIT",
+            "Image": "HeroesAndBandits/gui/images/Bandit.paa",
+            "ItemBlackList": []
         },
         {
             "Name": "medic",
-            "DisplayName": "#HAB_MEDIC"
+            "DisplayName": "#HAB_MEDIC",
+            "Image": "HeroesAndBandits/gui/images/Medic.paa",
+            "ItemBlackList": []
         },
         {
             "Name": "hunter",
-            "DisplayName": "#HAB_HUNTER"
+            "DisplayName": "#HAB_HUNTER",
+            "Image": "HeroesAndBandits/gui/images/Hunter.paa",
+            "ItemBlackList": []
         }
     ],
     "DefaultAffinity": {  //Default Affinity if they aren't one of the above
-        "Name": "Bambi",  
-        "DisplayName": "#HAB_BAMBI"
+        "Name": "bambi",
+        "DisplayName": "#HAB_BAMBI",
+        "Image": "HeroesAndBandits/gui/images/Bambi.paa",
+        "ItemBlackList": [
+            {
+                "MinPoints": -1,
+                "MaxPoints": -1,
+                "Location": "all",
+                "Items": [
+                    "BandanaMask_RedPattern",
+                    "BandanaMask_BlackPattern",
+                    "BandanaMask_CamoPattern",
+                    "BandanaMask_GreenPattern",
+                    "BandanaMask_PolkaPattern",
+                    "Bandana_Blue",
+                    "Bandana_Pink",
+                    "Bandana_Yellow",
+                    "Bandana_RedPattern",
+                    "Bandana_BlackPattern",
+                    "Bandana_CamoPattern",
+                    "Bandana_GreenPattern",
+                    "Bandana_PolkaPattern"
+                ]
+            }
+        ]
     },
     "ShowLevelIcon": 1,   // 1 Enabled|0 Disabled  If enabled it will show the level icon
     "LevelIconLocation": 2,    // 1 Top Right | 2 Status Bar  |  3 Both   This will change where the Level Icon will show on the players screen
