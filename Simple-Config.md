@@ -383,7 +383,7 @@ Default Value:
          }
      ]
 ```
-
+Guards in the simple config must use one of the guns in the [Simple Config Compatible Guns Table](https://github.com/daemonforge/Dayz-HeroesAndBandits/blob/master/Extras/SimpleConfigCompatibleGuns.csv)
 
 ## Full Default Config
 ```javascript
