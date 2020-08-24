@@ -356,6 +356,7 @@ To simplify the simple config all guards in the zone will have the same settings
 - `3` Can be killed, has a 90% Base Hit Chance high fire rate,
 - `2` Can be killed, has an 85% Base Hit Chance can be killed, medium fire rate  
 - `1` Can be killed, has an 80% Base Hit Chance can be killed, low fire rate 
+
 _[Use the Accuracy Table as reference for Approximate Accuracy ](https://github.com/daemonforge/Dayz-HeroesAndBandits/blob/master/Extras/AccuracyTable.csv)_
 ### Guards
 Default Value: 
