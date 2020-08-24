@@ -383,7 +383,7 @@ Default Value:
          }
      ]
 ```
-Guards in the simple config must use one of the guns in the [Simple Config Compatible Guns Table](https://github.com/daemonforge/Dayz-HeroesAndBandits/blob/master/Extras/SimpleConfigCompatibleGuns.csv)
+Guards in the simple config must use one of the guns in the [Simple Config Compatible Guns Table](https://github.com/daemonforge/Dayz-HeroesAndBandits/blob/master/Extras/SimpleConfigCompatibleGuns.csv), If you really want your gun supported please just let me know in the discord under Feature Request and Ill add it for the next patch.
 
 ## Full Default Config
 ```javascript
