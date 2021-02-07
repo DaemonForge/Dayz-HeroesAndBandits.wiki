@@ -33,9 +33,9 @@
     "HeroArmBands": [], //List of armbands for heroes
     "AffintyCantGoBelowZero": 1,// 1 Enabled|0 Disabled  This is used for mode 1 or 2 to prevent secondary affinities from going below 0 (This does not affect humanity
     "ResetAffinitiesOnDeath": 0,  // 1 Enabled|0  Disabled if enabled the affinities will reset on death
-    "ResetStatsOnDeath": 0,
-    "DodTags_EnableHumanityOnDogTags": 1,
-    "DodTags_EnableAffinityOnDogTags": 1,
+    "ResetStatsOnDeath": 0, // 1 Enabled | 0 Disabled If enabled it will reset the players stats on death
+    "DodTags_EnableHumanityOnDogTags": 1, // 1 Enabled | 0 Disabled If enabled it will show the players humanity on dog tags
+    "DodTags_EnableAffinityOnDogTags": 1, // 1 Enabled | 0 Disabled If enabled it will show the players Affinity on dog tags
     "Expansion_EnableIconOnPlayerTag": 1, // 1 Enabled|0 Disabled  This enables the humanity image to be shown on the players tag
     "Expansion_ImageTypePlayerTag": 0, //0 Affinty Image / 1 Level Image
     "Expansion_HideNameOnPlayerTag": 0, // 1 Enabled|0 Disabled  when enabled it hides the players name on the tag so only the image is shown
