@@ -103,8 +103,11 @@ How long in seconds the killfeed and suicidefeed notification will stay on the p
 ```json
     "KillFeed": 1
 ```
-SucideFeed
-    "SucideFeed": 0, // 1 Enabled|0 Disabled  If enabled this will show a suicide feed using system notifications
+## SucideFeed
+1 Enabled|0 Disabled  If enabled this will show a suicide feed using system notifications
+```json
+    "SucideFeed": 0
+```
 ## KillFeedMessageColor
 The Color for Killfeed and Sucide fee notifications in A R G B
 ```json
