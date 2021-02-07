@@ -22,10 +22,10 @@ There are two config modes for Heroes and Bandits, the first and default is The 
 ### Simple Config
 - [Simple Config File](https://pastebin.com/uvQfLFae) | [Simple Config Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Simple-Config)
 ### Advanced Configs
-- [Settings Config File](https://pastebin.com/H4q9ARAd) | [Settings Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
+- [Settings Config File](https://pastebin.com/u6FYfk6H) | [Settings Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/General-Settings-%7C-settings.json)
 - [Levels Config File](https://pastebin.com/vtnJJpC3) | [Levels Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Levels-Config-%7C-levels.json)
-- [Zones Config File](https://pastebin.com/Nw0XpQ18) | [Zones Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
-- [Actions Config File](https://pastebin.com/x80YZaKQ) | [Actions Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Actions-Config-%7C-actions.json)
+- [Zones Config File](https://pastebin.com/1KGAbiLZ) | [Zones Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Zones-Config-%7C-zones.json)
+- [Actions Config File](https://pastebin.com/pxRSusdq) | [Actions Wiki Page](https://github.com/daemonforge/Dayz-HeroesAndBandits/wiki/Actions-Config-%7C-actions.json)
 - [Actions Config File w/ Expansion](https://pastebin.com/9v6Pwnta)
 
 ## Supported Languages
