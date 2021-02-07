@@ -2,7 +2,7 @@
 [Default - settings.json](https://pastebin.com/H4q9ARAd)
 ```javascript
 {
-    "ConfigVersion": "5", //Config Version do not change
+    "ConfigVersion": "7", //Config Version do not change
     "Mode": 0,  //Humanity/Affinity mode currently only mod 0 works, mode 2 enables the secondary affinities and 1 enables highest affinity
     "NotificationMessageTime": 15, //How long kill feed and suicide feed notification will stay on the page
     "KillFeed": 1, // 1 Enabled|0 Disabled  If enabled this will show a kill feed using system notifications
@@ -32,6 +32,10 @@
     "HeroMasks": [], //List of masks for heroes
     "HeroArmBands": [], //List of armbands for heroes
     "AffintyCantGoBelowZero": 1,// 1 Enabled|0 Disabled  This is used for mode 1 or 2 to prevent secondary affinities from going below 0 (This does not affect humanity
+    "ResetAffinitiesOnDeath": 0,  // 1 Enabled|0  Disabled if enabled the affinities will reset on death
+    "ResetStatsOnDeath": 0,
+    "DodTags_EnableHumanityOnDogTags": 1,
+    "DodTags_EnableAffinityOnDogTags": 1,
     "Expansion_EnableIconOnPlayerTag": 1, // 1 Enabled|0 Disabled  This enables the humanity image to be shown on the players tag
     "Expansion_ImageTypePlayerTag": 0, //0 Affinty Image / 1 Level Image
     "Expansion_HideNameOnPlayerTag": 0, // 1 Enabled|0 Disabled  when enabled it hides the players name on the tag so only the image is shown
