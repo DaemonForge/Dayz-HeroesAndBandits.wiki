@@ -38,13 +38,10 @@ There are two config modes for Heroes and Bandits, the first and default is The 
 
 (If you want your language supported please contact me)
 ## To-Do List
-- Get guards to shoot guns at players when the zone kills them
 - Add custom skins for Hero's and Bandits so they are more easily identifiable
 - Add the ability for certain clothing to only be worn able by certain affinities
 - Create an export function for server leaderboards and a basic web app to view
 - Change Icon location settings to be client-side so that way players can choose where to show it
-- Add secondary affinities, eg Hunter, and Medic and make it expandable
-
 
 ## Repacking/Building from Source Code Rules
 For anyone interested in repacking please read all this
