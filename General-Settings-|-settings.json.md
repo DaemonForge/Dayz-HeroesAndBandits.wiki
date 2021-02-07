@@ -1,5 +1,5 @@
 #### Default config
-[Default - settings.json](https://pastebin.com/H4q9ARAd)
+[Default - settings.json](https://pastebin.com/u6FYfk6H)
 ```javascript
 {
     "ConfigVersion": "7", //Config Version do not change
