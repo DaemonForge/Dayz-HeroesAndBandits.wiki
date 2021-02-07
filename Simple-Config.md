@@ -3,7 +3,7 @@
 This is what I am calling the simple config it is meant to help new server owners use my mod without having to be overwhelmed with all the complex settings, or a nice way for those to get started with the basics of the config.
 
 ### ConfigVersion
-Current Default: `"ConfigVersion": "5"`
+Current Default: `"ConfigVersion": "7"`
 This setting should not be changed this is what I use to help ensure the mod auto-updates the config values every time I update
 ### UseSimple
 Current Default: `"UseSimple": 1,`
