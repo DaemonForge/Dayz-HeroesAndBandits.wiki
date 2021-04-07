@@ -275,7 +275,7 @@ Default Values
             "PreventWeaponRaise": 0,
             "PreventActions": 0,
             "PreventTrade": 0,
-            "KillAggressors": 0,
+            "KillAggressors": 1,
             "RespawnTimer": 600,
             "GuardDifficulty": 5,
             "Guards": [
@@ -342,9 +342,9 @@ With will prevent all humanity affecting actions from counting on the player's s
 ### PreventTrade
 Default Value: `"PreventTrade": 0,`
 If enabled and the [Trader Add On Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2202451506) is installed, this will prevent players from using the trade interaction on traders
-### KillAggressors _DOES NOTHING YET_
-Default Value: `"KillAggressors": 0,`
-This setting does nothing yet will be added in the future
+### KillAggressors
+Default Value: `"KillAggressors": 1,`
+This enables the guards to kill players who act aggressive inside the zone
 ### RespawnTimer
 Default Value: `"RespawnTimer": 600,`
 This is the Respawn Timers for all guards, essentially how long it will take the guard will respawn after they have been killed, if the guard is killable
