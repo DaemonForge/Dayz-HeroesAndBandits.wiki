@@ -33,7 +33,7 @@ Also it is important that zones at the same tier do not overlap if they do it ma
             "PreventWeaponRaise": 0,  // 1 Enabled|0 Disabled  If enabled this will prevent all players from raising their weapons inside the zone
             "PreventActions": 0, // 1 Enabled|0 Disabled  If enabled this this will prevent any action from affecting humanity
             "BlockTrader": 0, // 1 Enabled|0 Disabled  If enabled and the trader add on mod is installed on the client this will prevent the player from interacting with traders
-            "KillAggressors": 0, //DOES NOT DO ANYTHING YET
+            "KillAggressors": 0, // 1 Enabled|0 Disabled If enabled the AI will kill aggressive players inside the warning zone
             "Affinities": [ //A list of allowed affinities 
                 {
                     "Affinity": "bambi",
